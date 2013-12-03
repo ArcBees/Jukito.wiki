@@ -21,7 +21,7 @@ public class SimpleAllTest {
 }
 ```
 
-The above example will print either "Hello world" or "world Hello".
+The above example will print either "Hello" "world" or "world" "Hello".
 
 Behind the scene Jukito looks for the `@All` annotation. When such an annotation is encountered Jukito will collect all bindings matching the type of the annotated argument.
 Finally it will call the test for every bound input executing it multiple times.
