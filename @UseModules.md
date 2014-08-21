@@ -1,6 +1,6 @@
 @UseModules annotation can be used to inherit common module or to install already existing module. The only restriction is that the modules imported must not extends JukitoModule.
 
-Here's an exemple that you can find under the Jukito:
+Here's an exemple that you can find under the Jukito test sources:
 
 ```java
 RunWith(JukitoRunner.class)
