@@ -1,4 +1,4 @@
-@UseModules annotation can be used to inherit common module or to install already existing module. The only restriction is that the modules imported must not extends JukitoModule.
+@UseModules annotation can be used to inherit bindings from an already existing module. @UseModules an array of module classes and can be applied to a test class or a test methods. The only restriction is that the modules imported must not extends JukitoModule.
 
 Here's an exemple that you can find under the Jukito test sources:
 
