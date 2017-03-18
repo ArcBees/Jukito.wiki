@@ -37,7 +37,7 @@ To see the snapshot, go to Sonatype's Nexus at http://oss.sonatype.org/ and navi
 
 Releasing is done in two steps: first staging a release, the performing the actual release.
 
-###Staging the release
+### Staging the release
 This is explained in section 7a.2 of the previous document.
 
 Before you deploy a release you should make sure all the source is committed and pushed to the Google Code repository. You do not have to tag the code, it will be done automatically by Maven in the following steps. This is done via:
