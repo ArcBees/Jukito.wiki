@@ -1,10 +1,10 @@
-##Introduction
+## Introduction
 This page describes the procedure to follow when releasing Jukito. It is targetted to project owners and contributors.
 
-##Starting point
+## Starting point
 The starting point is the [Sonatype OSS Maven Repository User Guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide). Follow all the steps in there. Among other things you will have to install [GPG](http://www.gnupg.org/) and generate keys. The process is explained [in this guide](http://www.sonatype.com/people/2010/01/how-to-generate-pgp-signatures-with-maven/).
 
-##Specifying your Google Code credentials
+## Specifying your Google Code credentials
 The various deployment steps need Maven to know your Google Code credentials. You specify them on your local machine by adding the following to Maven's settings.xml:
 
 ```
@@ -19,7 +19,7 @@ The various deployment steps need Maven to know your Google Code credentials. Yo
 </servers>
 ```
 
-##Deploying a snapshot
+## Deploying a snapshot
 **Important!** Make sure you quit Eclipse before doing that, so that there is no interference between Eclipse automatic building and Maven.
 
 This is explained in section 7a.2 of the previous document.
@@ -32,7 +32,7 @@ mvn clean deploy
 
 To see the snapshot, go to Sonatype's Nexus at http://oss.sonatype.org/ and navigate to `Repositories > Snapshots > org > jukito`.
 
-##Releasing a new version
+## Releasing a new version
 **Important!** Make sure you quit Eclipse before doing that, so that there is no interference between Eclipse automatic building and Maven.
 
 Releasing is done in two steps: first staging a release, the performing the actual release.
@@ -55,7 +55,7 @@ mvn release:perform -Dgpg.passphrase=yourpassphrase
 
 To see the staging release, go to Sonatype's Nexus at http://oss.sonatype.org/ and navigate to `Staging Repositories`. You must be logged in to see this.
 
-###Releasing
+### Releasing
 This is explained in section 8 of the previous document.
 
 Once you see the staging release on Nexus, simply select it, click `Close`, and enter a brief description.
